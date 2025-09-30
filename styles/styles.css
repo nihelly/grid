@@ -1,0 +1,76 @@
+.Conteiner {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: repeat(5,100px);
+    gap: 10px;
+}
+.i1{
+    grid-column: 1/2;
+    grid-row: 1/2;
+    background-color: rgb(232, 201, 247);
+}
+.i2{
+    grid-column: 2/3;
+    grid-row: 1/2;
+    background-color: rgb(232, 201, 247);
+}
+.i3{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: rgb(232, 201, 247);
+}
+.i4{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    background-color: rgb(232, 201, 247);
+}
+.i5{
+    grid-column: 1/2;
+    grid-row: 3/4;
+    background-color: rgb(232, 201, 247);
+}
+.i6{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    background-color: rgb(232, 201, 247);
+}
+.i7{
+    grid-column: 1/2;
+    grid-row: 4/5;
+    background-color: rgb(232, 201, 247);
+}
+.i8{
+    grid-column: 2/3;
+    grid-row: 4/5;
+    background-color: rgb(232, 201, 247);
+}
+.i9{
+    grid-column: 1/2;
+    grid-row: 5/6;
+    background-color: rgb(232, 201, 247);
+}
+.i10{
+    grid-column: 2/3;
+    grid-row: 5/6;
+    background-color: rgb(232, 201, 247);
+}
+.i11{
+    grid-column: 3/5;
+    grid-row: 1/2;
+    background-color: rgb(232, 201, 247);
+}
+.i12{
+    grid-column: 3/5;
+    grid-row: 2/6;
+    background-color: rgb(232, 201, 247);
+}
+.i13{
+    grid-column: 5/6;
+    grid-row:1/2;
+    background-color: rgb(232, 201, 247);
+}
+.i14{
+    grid-column: 5/6;
+    grid-row: 2/6;
+    background-color: rgb(232, 201, 247);
+}
